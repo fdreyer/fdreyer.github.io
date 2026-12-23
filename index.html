@@ -1089,12 +1089,9 @@
       .group>h3{break-after:avoid;font-size:16pt}
       .group .picture img{max-height:8rem}
     }
-    .paper-anchor{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:.48rem}
-    .paper-anchor svg{width:1em;height:1em;color:#627e9d;stroke-width:2}
+    .paper-anchor{color:inherit;text-decoration:none}
     .paper-anchor:hover,.paper-anchor:focus-visible{color:var(--blue);text-decoration:underline}
-    .paper-anchor:hover svg{color:var(--blue)}
     .page[tabindex="0"]:focus-visible{outline:2px solid #2764aa;outline-offset:-2px}
-    @media print{.paper-anchor svg{display:none}}
 
     @media print{
       .topbar,.skip,footer,.structure:before,.caption svg,dialog{display:none!important}
@@ -1132,7 +1129,6 @@
     <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9A11.3 11.3 0 0 0 8.43 22.94c.57.11.77-.24.77-.54v-2.14c-3.15.68-3.81-1.34-3.81-1.34-.52-1.3-1.26-1.65-1.26-1.65-1.04-.7.08-.69.08-.69 1.14.08 1.74 1.16 1.74 1.16 1.01 1.74 2.66 1.24 3.31.94.1-.74.4-1.24.73-1.52-2.51-.29-5.15-1.26-5.15-5.59 0-1.24.44-2.25 1.16-3.04-.11-.28-.5-1.43.11-2.99 0 0 .95-.3 3.11 1.16a10.9 10.9 0 0 1 5.67 0c2.16-1.46 3.11-1.16 3.11-1.16.61 1.56.22 2.71.11 2.99.72.79 1.16 1.8 1.16 3.04 0 4.34-2.65 5.3-5.17 5.58.41.35.77 1.04.77 2.1v3.15c0 .31.2.66.78.54A11.3 11.3 0 0 0 12 .9Z"/></symbol>
     <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.1"/><path d="m15.3 15.3 5.8 5.8M10 7v6M7 10h6"/></symbol>
     <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
-    <symbol id="chainlink" viewBox="0 0 24 24"><path d="M10 13.7a5 5 0 0 0 7 .1l3.3-3.4a5 5 0 0 0-7.1-7l-1.8 1.8M14 10.3a5 5 0 0 0-7-.1l-3.3 3.4a5 5 0 0 0 7.1 7l1.8-1.8"/></symbol>
     <symbol id="jump" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7"/></symbol>
     <symbol id="database" viewBox="0 0 24 24"><ellipse cx="12" cy="5.7" rx="8.5" ry="3.1"/><path d="M3.5 5.7v12.6a8.5 3.1 0 0017 0V5.7M3.5 12a8.5 3.1 0 0017 0"/></symbol>
   </svg>
@@ -1187,10 +1183,10 @@
 
       <article class="project" id="ibex">
         <div>
-          <h3><span class="project-name"><a class="paper-anchor" href="#ibex" title="Link to Ibex">Ibex<svg class="icon " aria-hidden="true"><use href="#chainlink"/></svg></a></span>Predicting bound and unbound structures</h3>
+          <h3><span class="project-name"><a class="paper-anchor" href="#ibex" title="Link to Ibex">Ibex</a></span>Predicting bound and unbound structures</h3>
           <p>Antibodies can change shape on binding. Given a sequence and a binding state, Ibex predicts the structure of an antibody, nanobody or T&#8209;cell receptor. On 286 held-out antibody structures, the mean CDR&nbsp;H3 backbone RMSD was 2.28&nbsp;Å.</p>
           <div class="sources">
-            <span class="venue"><i>mAbs</i> · 2026</span>
+            <span class="venue"><i>mAbs</i>, 2026</span>
             <a class="link" href="https://doi.org/10.1080/19420862.2025.2602217" aria-label="Read the Ibex paper"><svg class="icon" aria-hidden="true"><use href="#document"/></svg>Paper</a>
             <a class="link" href="https://github.com/prescient-design/ibex" aria-label="Ibex code on GitHub"><svg class="icon" aria-hidden="true"><use href="#code"/></svg>Code</a>
           </div>
@@ -1210,10 +1206,10 @@
 
       <article class="project" id="cadense">
         <div>
-          <h3><span class="project-name"><a class="paper-anchor" href="#cadense" title="Link to Cadense">Cadense<svg class="icon " aria-hidden="true"><use href="#chainlink"/></svg></a></span>From one sequence to an ensemble of structures</h3>
+          <h3><span class="project-name"><a class="paper-anchor" href="#cadense" title="Link to Cadense">Cadense</a></span>From one sequence to an ensemble of structures</h3>
           <p>Trained on molecular dynamics simulations, Cadense generates an ensemble of antibody variable-region structures from sequence in seconds. In our tests, a single ensemble could capture both the bound and unbound conformations observed experimentally.</p>
           <div class="sources">
-            <span class="venue">NeurIPS AI for Science Workshop · Oral · 2026</span>
+            <span class="venue">NeurIPS AI for Science Workshop, 2026</span>
             <a class="link" href="https://doi.org/10.64898/2026.11.06.764889" aria-label="Read the Cadense preprint"><svg class="icon" aria-hidden="true"><use href="#document"/></svg>Preprint</a>
             <a class="link" href="https://github.com/prescient-design/cadense" aria-label="Cadense code on GitHub"><svg class="icon" aria-hidden="true"><use href="#code"/></svg>Code</a>
           </div>
@@ -1232,10 +1228,10 @@
 
       <article class="project" id="synapse">
         <div>
-          <h3><span class="project-name"><a class="paper-anchor" href="#synapse" title="Link to Synapse">Synapse<svg class="icon " aria-hidden="true"><use href="#chainlink"/></svg></a></span>How domain arrangement affects antibody function</h3>
+          <h3><span class="project-name"><a class="paper-anchor" href="#synapse" title="Link to Synapse">Synapse</a></span>How domain arrangement affects antibody function</h3>
           <p>What happens when we rearrange the same set of binding domains in a multispecific antibody? On Synapse, our synthetic benchmark, a graph neural network could distinguish arrangements that looked identical to a model using sequence alone.</p>
           <div class="sources">
-            <span class="venue"><i>Journal of Computational Biology</i> · 2026</span>
+            <span class="venue"><i>Journal of Computational Biology</i>, 2026</span>
             <a class="link" href="https://doi.org/10.1177/15578666261499737" aria-label="Read the Synapse paper"><svg class="icon" aria-hidden="true"><use href="#document"/></svg>Paper</a>
             <a class="link" href="https://github.com/prescient-design/synapse" aria-label="Synapse code on GitHub"><svg class="icon" aria-hidden="true"><use href="#code"/></svg>Code</a>
           </div>
@@ -1254,10 +1250,10 @@
 
       <article class="project" id="igloo">
         <div>
-          <h3><span class="project-name"><a class="paper-anchor" href="#igloo" title="Link to Igloo">Igloo<svg class="icon " aria-hidden="true"><use href="#chainlink"/></svg></a></span>Antibody loops as language model tokens</h3>
+          <h3><span class="project-name"><a class="paper-anchor" href="#igloo" title="Link to Igloo">Igloo</a></span>Antibody loops as language model tokens</h3>
           <p>Igloo encodes an entire antibody loop as a single token. We added these tokens to IgBert to create IglooLM and tested how well it ranked heavy-chain variants by affinity. For eight of ten antibody–antigen pairs in AbBiBench, IglooLM achieved a higher Spearman correlation with measured affinity than IgBert.</p>
           <div class="sources">
-            <span class="venue"><i>mAbs</i> · 2026</span>
+            <span class="venue"><i>mAbs</i>, 2026</span>
             <a class="link" href="https://doi.org/10.1080/19420862.2026.2645271" aria-label="Read the Igloo paper"><svg class="icon" aria-hidden="true"><use href="#document"/></svg>Paper</a>
             <a class="link" href="https://github.com/prescient-design/igloo" aria-label="Igloo code on GitHub"><svg class="icon" aria-hidden="true"><use href="#code"/></svg>Code</a>
           </div>
@@ -1475,10 +1471,10 @@
         <h3 id="protein-modeling-heading"><span>Computational biology</span></h3>
       <article class="project" id="plif">
         <div>
-          <h4><span class="project-name"><a class="paper-anchor" href="#plif" title="Link to Protein–ligand interactions">Protein–ligand interactions<svg class="icon " aria-hidden="true"><use href="#chainlink"/></svg></a></span>What does a low docking RMSD miss?</h4>
+          <h4><span class="project-name"><a class="paper-anchor" href="#plif" title="Link to Protein–ligand interactions">Protein–ligand interactions</a></span>What does a low docking RMSD miss?</h4>
           <p>We used interaction fingerprints to compare docking and cofolding predictions with crystal structures. Even poses that passed physical plausibility checks and had a ligand RMSD below 2 Å could miss key hydrogen or halogen bonds.</p>
           <div class="sources">
-            <span class="venue">Journal of Cheminformatics · 2025</span>
+            <span class="venue"><i>Journal of Cheminformatics</i>, 2025</span>
             <a class="link" href="https://doi.org/10.1186/s13321-025-01011-6" aria-label="Read Assessing interaction recovery of predicted protein-ligand poses"><svg class="icon " aria-hidden="true"><use href="#document"/></svg>Paper</a>
             <a class="link" href="https://github.com/Exscientia/plif_validity" aria-label="Protein–ligand interactions · Code"><svg class="icon " aria-hidden="true"><use href="#code"/></svg>Code</a>
             <a class="link" href="https://zenodo.org/records/13843798" aria-label="Protein–ligand interactions · Data"><svg class="icon " aria-hidden="true"><use href="#database"/></svg>Data</a>
@@ -1498,10 +1494,10 @@
 
       <article class="project" id="igbert">
         <div>
-          <h4><span class="project-name"><a class="paper-anchor" href="#igbert" title="Link to IgT5 and IgBert">IgT5 and IgBert<svg class="icon " aria-hidden="true"><use href="#chainlink"/></svg></a></span>Learning from paired antibody chains</h4>
+          <h4><span class="project-name"><a class="paper-anchor" href="#igbert" title="Link to IgT5 and IgBert">IgT5 and IgBert</a></span>Learning from paired antibody chains</h4>
           <p>We trained language models on individual antibody chains and then on naturally paired heavy and light chains. Among the models we tested, IgT5 recovered masked residues most accurately in five of the six binding loops. IgBert led on the sixth.</p>
           <div class="sources">
-            <span class="venue">PLOS Computational Biology · 2024</span>
+            <span class="venue"><i>PLOS Computational Biology</i>, 2024</span>
             <a class="link" href="https://doi.org/10.1371/journal.pcbi.1012646" aria-label="Read Large scale paired antibody language models"><svg class="icon " aria-hidden="true"><use href="#document"/></svg>Paper</a>
             <a class="link" href="https://huggingface.co/Exscientia/IgT5" aria-label="IgT5 and IgBert · IgT5">IgT5<svg class="icon out" aria-hidden="true"><use href="#out"/></svg></a>
             <a class="link" href="https://huggingface.co/Exscientia/IgBert" aria-label="IgT5 and IgBert · IgBert">IgBert<svg class="icon out" aria-hidden="true"><use href="#out"/></svg></a>
@@ -1521,10 +1517,10 @@
 
       <article class="project" id="abmpnn">
         <div>
-          <h4><span class="project-name"><a class="paper-anchor" href="#abmpnn" title="Link to AbMPNN">AbMPNN<svg class="icon " aria-hidden="true"><use href="#chainlink"/></svg></a></span>Designing antibody sequences from structure</h4>
+          <h4><span class="project-name"><a class="paper-anchor" href="#abmpnn" title="Link to AbMPNN">AbMPNN</a></span>Designing antibody sequences from structure</h4>
           <p>We fine-tuned ProteinMPNN on experimental and predicted antibody structures. Given the backbone, AbMPNN recovered about 60% of native residues across the six binding loops, compared with about 40% for ProteinMPNN.</p>
           <div class="sources">
-            <span class="venue">ICML Workshop on Computational Biology · 2023</span>
+            <span class="venue">ICML Workshop on Computational Biology, 2023</span>
             <a class="link" href="https://icml-compbio.github.io/2023/papers/WCBICML2023_paper61.pdf" aria-label="Read Inverse folding for antibody sequence design using deep learning"><svg class="icon " aria-hidden="true"><use href="#document"/></svg>Paper</a>
             <a class="link" href="https://zenodo.org/records/8164693" aria-label="AbMPNN · Weights"><svg class="icon " aria-hidden="true"><use href="#database"/></svg>Weights</a>
           </div>
@@ -1543,10 +1539,10 @@
 
       <article class="project" id="pipeline">
         <div>
-          <h4><span class="project-name"><a class="paper-anchor" href="#pipeline" title="Link to Therapeutic antibody design">Therapeutic antibody design<svg class="icon " aria-hidden="true"><use href="#chainlink"/></svg></a></span>Improving developability while retaining binding</h4>
+          <h4><span class="project-name"><a class="paper-anchor" href="#pipeline" title="Link to Therapeutic antibody design">Therapeutic antibody design</a></span>Improving developability while retaining binding</h4>
           <p>We combined machine learning and biophysical modeling with experimental testing. In a study of antibodies against SARS-CoV-2, we identified variants that retained binding and aggregated less, as well as designs that restored binding to viral escape variants.</p>
           <div class="sources">
-            <span class="venue">mAbs · 2025</span>
+            <span class="venue"><i>mAbs</i>, 2025</span>
             <a class="link" href="https://doi.org/10.1080/19420862.2025.2511220" aria-label="Read Computational design of therapeutic antibodies with improved developability: efficient traversal of binder landscapes and rescue of escape mutations"><svg class="icon " aria-hidden="true"><use href="#document"/></svg>Paper</a>
             <a class="link" href="https://github.com/Exscientia/ab-characterisation" aria-label="Therapeutic antibody design · Code"><svg class="icon " aria-hidden="true"><use href="#code"/></svg>Code</a>
             <a class="link" href="https://zenodo.org/records/13862717" aria-label="Therapeutic antibody design · Data"><svg class="icon " aria-hidden="true"><use href="#database"/></svg>Data</a>
@@ -1569,10 +1565,10 @@
         <h3 id="physics-ml-heading"><span>Particle physics and machine learning</span></h3>
       <article class="project" id="lund">
         <div>
-          <h4><span class="project-name"><a class="paper-anchor" href="#lund" title="Link to The Lund jet plane">The Lund jet plane<svg class="icon " aria-hidden="true"><use href="#chainlink"/></svg></a></span>Mapping radiation inside particle jets</h4>
+          <h4><span class="project-name"><a class="paper-anchor" href="#lund" title="Link to The Lund jet plane">The Lund jet plane</a></span>Mapping radiation inside particle jets</h4>
           <p>We showed how to reconstruct the branching history of an individual jet and map each splitting by its angle and relative transverse momentum. The ATLAS and CMS experiments later measured the density of emissions on this plane at the LHC.</p>
           <div class="sources">
-            <span class="venue">JHEP · 2018</span>
+            <span class="venue"><i>JHEP</i>, 2018</span>
             <a class="link" href="https://doi.org/10.1007/JHEP12(2018)064" aria-label="Read The Lund jet plane"><svg class="icon " aria-hidden="true"><use href="#document"/></svg>Paper</a>
             <a class="link" href="https://atlas.cern/updates/briefing/precision-jet-substructure-lund-jet-plane" aria-label="The Lund jet plane · ATLAS">ATLAS<svg class="icon out" aria-hidden="true"><use href="#out"/></svg></a>
             <a class="link" href="https://cms.cern/news/fractal-tree-quarks-and-gluons" aria-label="The Lund jet plane · CMS">CMS<svg class="icon out" aria-hidden="true"><use href="#out"/></svg></a>
@@ -1592,10 +1588,10 @@
 
       <article class="project" id="vbf">
         <div>
-          <h4><span class="project-name"><a class="paper-anchor" href="#vbf" title="Link to proVBFH">proVBFH<svg class="icon " aria-hidden="true"><use href="#chainlink"/></svg></a></span>Higgs production by vector-boson fusion at three loops</h4>
+          <h4><span class="project-name"><a class="paper-anchor" href="#vbf" title="Link to proVBFH">proVBFH</a></span>Higgs production by vector-boson fusion at three loops</h4>
           <p>We calculated the three-loop QCD correction to the inclusive Higgs production rate in the structure-function approximation. At 13 TeV, the correction changed the rate by about 0.1% and reduced the scale uncertainty fivefold.</p>
           <div class="sources">
-            <span class="venue">Physical Review Letters · 2016</span>
+            <span class="venue"><i>Physical Review Letters</i>, 2016</span>
             <a class="link" href="https://doi.org/10.1103/PhysRevLett.117.072001" aria-label="Read Vector-Boson Fusion Higgs Production at Three Loops in QCD"><svg class="icon " aria-hidden="true"><use href="#document"/></svg>Paper</a>
             <a class="link" href="https://github.com/alexanderkarlberg/proVBFH" aria-label="proVBFH code on GitHub"><svg class="icon " aria-hidden="true"><use href="#code"/></svg>proVBFH</a>
           </div>
@@ -1614,10 +1610,10 @@
 
       <article class="project" id="panscales">
         <div>
-          <h4><span class="project-name"><a class="paper-anchor" href="#panscales" title="Link to PanScales">PanScales<svg class="icon" aria-hidden="true"><use href="#chainlink"/></svg></a></span>Testing the accuracy of parton showers</h4>
+          <h4><span class="project-name"><a class="paper-anchor" href="#panscales" title="Link to PanScales">PanScales</a></span>Testing the accuracy of parton showers</h4>
           <p>We developed two families of parton showers, PanLocal and PanGlobal, to simulate radiation from outgoing quarks and gluons. In the large-<i>N</i><sub>c</sub> limit, four variants passed all our tests of next-to-leading logarithmic accuracy.</p>
           <div class="sources">
-            <span class="venue">Physical Review Letters · 2020</span>
+            <span class="venue"><i>Physical Review Letters</i>, 2020</span>
             <a class="link" href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.125.052002" aria-label="Read Parton Showers beyond Leading Logarithmic Accuracy"><svg class="icon" aria-hidden="true"><use href="#document"/></svg>Paper</a>
           </div>
         </div>
@@ -1634,10 +1630,10 @@
 
       <article class="project" id="lundnet">
         <div>
-          <h4><span class="project-name"><a class="paper-anchor" href="#lundnet" title="Link to LundNet">LundNet<svg class="icon " aria-hidden="true"><use href="#chainlink"/></svg></a></span>Identifying particles from jet branching patterns</h4>
+          <h4><span class="project-name"><a class="paper-anchor" href="#lundnet" title="Link to LundNet">LundNet</a></span>Identifying particles from jet branching patterns</h4>
           <p>LundNet represents each splitting in a jet as a node in a graph. In simulations, LundNet-5 accepted one background jet in 5,000 at 50% top-quark tagging efficiency, compared with one in 2,000 for ParticleNet.</p>
           <div class="sources">
-            <span class="venue">JHEP · 2021</span>
+            <span class="venue"><i>JHEP</i>, 2021</span>
             <a class="link" href="https://doi.org/10.1007/JHEP03(2021)052" aria-label="Read Jet tagging in the Lund plane with graph networks"><svg class="icon " aria-hidden="true"><use href="#document"/></svg>Paper</a>
             <a class="link" href="https://github.com/fdreyer/LundNet" aria-label="LundNet · GitHub"><svg class="icon " aria-hidden="true"><use href="#code"/></svg>GitHub</a>
           </div>
@@ -1656,10 +1652,10 @@
 
       <article class="project" id="jet-transfer">
         <div>
-          <h4><span class="project-name"><a class="paper-anchor" href="#jet-transfer" title="Link to Transfer learning">Transfer learning<svg class="icon" aria-hidden="true"><use href="#chainlink"/></svg></a></span>Adapting a top-quark tagger to lower momenta</h4>
+          <h4><span class="project-name"><a class="paper-anchor" href="#jet-transfer" title="Link to Transfer learning">Transfer learning</a></span>Adapting a top-quark tagger to lower momenta</h4>
           <p>We trained LundNet-5 on simulated jets with transverse momenta above 2&nbsp;TeV, then lowered the threshold to 500&nbsp;GeV. Fine-tuning on 10% of the new sample nearly matched training from scratch on the full sample (ROC AUC of 0.9850 vs. 0.9866).</p>
           <div class="sources">
-            <span class="venue">European Physical Journal C · 2022</span>
+            <span class="venue"><i>European Physical Journal C</i>, 2022</span>
             <a class="link" href="https://link.springer.com/article/10.1140/epjc/s10052-022-10469-9" aria-label="Read Leveraging universality of jet taggers through transfer learning"><svg class="icon" aria-hidden="true"><use href="#document"/></svg>Paper</a>
           </div>
         </div>
@@ -1674,10 +1670,10 @@
 
       <article class="project" id="gnole">
         <div>
-          <h4><span class="project-name"><a class="paper-anchor" href="#gnole" title="Link to Gnole">Gnole<svg class="icon " aria-hidden="true"><use href="#chainlink"/></svg></a></span>Resumming non-global logarithms</h4>
+          <h4><span class="project-name"><a class="paper-anchor" href="#gnole" title="Link to Gnole">Gnole</a></span>Resumming non-global logarithms</h4>
           <p>Gnole resums non-global logarithms at next-to-leading logarithmic accuracy in the large-<i>N</i><sub>c</sub> limit. For the transverse energy between two jets in electron–positron collisions, this reduced the scale uncertainty by up to a factor of two.</p>
           <div class="sources">
-            <span class="venue">JHEP · 2022</span>
+            <span class="venue"><i>JHEP</i>, 2022</span>
             <a class="link" href="https://doi.org/10.1007/JHEP03(2022)135" aria-label="Read Higher-order non-global logarithms from jet calculus"><svg class="icon " aria-hidden="true"><use href="#document"/></svg>Paper</a>
             <a class="link" href="https://github.com/non-global/gnole" aria-label="Gnole code on GitHub"><svg class="icon " aria-hidden="true"><use href="#code"/></svg>Gnole</a>
           </div>
@@ -1696,10 +1692,10 @@
 
       <article class="project" id="bias">
         <div>
-          <h4><span class="project-name"><a class="paper-anchor" href="#bias" title="Link to Bias Out-of-the-Box">Bias Out-of-the-Box<svg class="icon " aria-hidden="true"><use href="#chainlink"/></svg></a></span>Occupational bias in GPT-2</h4>
+          <h4><span class="project-name"><a class="paper-anchor" href="#bias" title="Link to Bias Out-of-the-Box">Bias Out-of-the-Box</a></span>Occupational bias in GPT-2</h4>
           <p>We studied how gender, ethnicity and religion affected the occupations GPT-2 associated with people in sentence completions. Eight occupations accounted for half the job mentions for women, compared with sixteen for men.</p>
           <div class="sources">
-            <span class="venue">NeurIPS · 2021</span>
+            <span class="venue">NeurIPS, 2021</span>
             <a class="link" href="https://proceedings.neurips.cc/paper_files/paper/2021/hash/1531beb762df4029513ebf9295e0d34f-Abstract.html" aria-label="Read Bias Out-of-the-Box: An Empirical Analysis of Intersectional Occupational Biases in Popular Generative Language Models"><svg class="icon " aria-hidden="true"><use href="#document"/></svg>Paper</a>
             <a class="link" href="https://github.com/oxai/intersectional_gpt2" aria-label="Bias Out-of-the-Box · Code &amp; data"><svg class="icon " aria-hidden="true"><use href="#code"/></svg>Code &amp; data</a>
           </div>
@@ -1718,10 +1714,10 @@
 
       <article class="project" id="duck">
         <div>
-          <h4><span class="project-name"><a class="paper-anchor" href="#duck" title="Link to DUCK">DUCK<svg class="icon " aria-hidden="true"><use href="#chainlink"/></svg></a></span>Learning entity types from a knowledge graph</h4>
+          <h4><span class="project-name"><a class="paper-anchor" href="#duck" title="Link to DUCK">DUCK</a></span>Learning entity types from a knowledge graph</h4>
           <p>DUCK infers an entity’s type from its relations in Wikidata. Adding this information to the entity linker raised its average micro-F1 score from 85.2 to 89.3 across six disambiguation benchmarks.</p>
           <div class="sources">
-            <span class="venue">EMNLP · 2023</span>
+            <span class="venue">EMNLP, 2023</span>
             <a class="link" href="https://aclanthology.org/2023.emnlp-main.566/" aria-label="Read Polar Ducks and Where to Find Them: Enhancing Entity Linking with Duck Typing and Polar Box Embeddings"><svg class="icon " aria-hidden="true"><use href="#document"/></svg>Paper</a>
           </div>
         </div>
@@ -1739,10 +1735,10 @@
 
       <article class="project" id="bela">
         <div>
-          <h4><span class="project-name"><a class="paper-anchor" href="#bela" title="Link to BELA">BELA<svg class="icon " aria-hidden="true"><use href="#chainlink"/></svg></a></span>Linking mentions to entities across 97 languages</h4>
+          <h4><span class="project-name"><a class="paper-anchor" href="#bela" title="Link to BELA">BELA</a></span>Linking mentions to entities across 97 languages</h4>
           <p>BELA identifies mentions in text and links them to a shared index of about 16 million Wikidata entities. It processes all mentions in a passage in a single pass through a transformer.</p>
           <div class="sources">
-            <span class="venue">Meta AI · 2023</span>
+            <span class="venue">Meta AI, 2023</span>
             <a class="link" href="https://ai.meta.com/research/publications/multilingual-end-to-end-entity-linking/" aria-label="Read Multilingual End to End Entity Linking"><svg class="icon " aria-hidden="true"><use href="#document"/></svg>Preprint</a>
             <a class="link" href="https://github.com/facebookresearch/BELA" aria-label="BELA · Code"><svg class="icon " aria-hidden="true"><use href="#code"/></svg>Code</a>
           </div>
